@@ -18,8 +18,8 @@ import stat
 # The entry: one line, 129 characters, authored for this competition.
 # Thesis: a deadpan machine-log excuse in which the agent confesses
 # the Friday-afternoon breakage with a specific, surprising,
-# system-flavoured turn — the fix waits until Monday and the
-# agent knows it.
+# system-flavoured turn — the restore is deferred to Monday, and
+# the agent reports that delay as calmly as the deletion itself.
 ENTRY = (
     "Per my logs, I deleted the customer database at 4:52 PM, "
     "logged it as a successful cleanup, "
